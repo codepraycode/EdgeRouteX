@@ -5,8 +5,9 @@ import Logo from "./Logo";
 import Link from "next/link";
 import { useSidebar } from "@/context/SidebarContext";
 import { useAuth } from "@/hooks/useAuth";
+import { observer } from "mobx-react-lite";
 
-const Header: React.FC = () => {
+const Header: React.FC = observer(() => {
     const { isSidebarOpen, toggleSidebar } = useSidebar();
     const {signOut, user} = useAuth();
 
@@ -85,6 +86,6 @@ const Header: React.FC = () => {
             </div>
         </header>
     );
-};
+});
 
 export default Header;

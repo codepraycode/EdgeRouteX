@@ -29,7 +29,7 @@ export function useAuth() {
       if (!user) {
         toast.error("Sign up failed");
     } else {
-        toast.success("Check your email to confirm your account!: " + user.email);
+        toast.success("Account created: " + user.email);
     }
     },
     [store]
